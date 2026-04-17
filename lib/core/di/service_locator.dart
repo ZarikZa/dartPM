@@ -29,10 +29,6 @@ Future<void> setupDependencies() async {
     AuthInterceptor(() => demoToken),
     PrettyDioLogger(
       requestHeader: true,
-      requestBody: true,
-      responseHeader: false,
-      responseBody: true,
-      error: true,
       compact: true,
       maxWidth: 120,
     ),
